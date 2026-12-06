@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="agy-petal-top" x1="48" y1="18" x2="80" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4285F4"/>
+    </linearGradient>
+    <linearGradient id="agy-petal-right" x1="78" y1="50" x2="110" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#9B72CB"/>
+    </linearGradient>
+    <linearGradient id="agy-petal-bottom" x1="50" y1="78" x2="78" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9B72CB"/>
+      <stop offset="100%" stop-color="#D96570"/>
+    </linearGradient>
+    <linearGradient id="agy-petal-left" x1="18" y1="52" x2="50" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#9B72CB"/>
+    </linearGradient>
+    <linearGradient id="agy-core-prism" x1="53" y1="53" x2="75" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#9B72CB"/>
+    </linearGradient>
+    <linearGradient id="agy-orbit-arc" x1="16" y1="84" x2="112" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#4285F4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D96570" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle translucent orbital halo (10%+ margin preserved) -->
+  <circle cx="64" cy="64" r="44" fill="url(#agy-petal-left)" fill-opacity="0.09" stroke="url(#agy-orbit-arc)" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Dual asymmetric Antigravity orbital gravity arcs -->
+  <ellipse cx="64" cy="64" rx="48" ry="17" transform="rotate(-24 64 64)" stroke="url(#agy-orbit-arc)" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.65"/>
+  <path d="M18 76 C33 93 93 78 110 47" stroke="url(#agy-orbit-arc)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Hollow-Core Faceted Gemini Star: 4 split concave astroid petals -->
+  <path d="M64 18 C66.2 38 71 45.5 76.5 49.5 L64 44.5 L51.5 49.5 C57 45.5 61.8 38 64 18 Z" fill="url(#agy-petal-top)"/>
+  <path d="M110 64 C90 66.2 82.5 71 78.5 76.5 L83.5 64 L78.5 51.5 C82.5 57 90 61.8 110 64 Z" fill="url(#agy-petal-right)"/>
+  <path d="M64 110 C61.8 90 57 82.5 51.5 78.5 L64 83.5 L76.5 78.5 C71 82.5 66.2 90 64 110 Z" fill="url(#agy-petal-bottom)"/>
+  <path d="M18 64 C38 61.8 45.5 57 49.5 51.5 L44.5 64 L49.5 76.5 C45.5 71 38 66.2 18 64 Z" fill="url(#agy-petal-left)"/>
+
+  <!-- Levitating luminous memory core prism inside the hollow vault -->
+  <path d="M64 53 L75 64 L64 75 L53 64 Z" fill="url(#agy-core-prism)"/>
+  <path d="M64 53 L75 64 L64 64 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+
+  <!-- Micro constellation sparkles & orbital satellite -->
+  <path d="M98 25 C98.7 29.8 101.2 32.3 106 33 C101.2 33.7 98.7 36.2 98 41 C97.3 36.2 94.8 33.7 90 33 C94.8 32.3 97.3 29.8 98 25 Z" fill="#38BDF8"/>
+  <path d="M30 88 C30.6 91.6 32.4 93.4 36 94 C32.4 94.6 30.6 96.4 30 100 C29.4 96.4 27.6 94.6 24 94 C27.6 93.4 29.4 91.6 30 88 Z" fill="#9B72CB"/>
+  <circle cx="107" cy="48" r="4.2" fill="#38BDF8"/>
+  <circle cx="107" cy="48" r="1.8" fill="#FFFFFF"/>
+</svg>

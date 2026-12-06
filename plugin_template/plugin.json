@@ -1,0 +1,14 @@
+{
+  "name": "agy-mem",
+  "displayName": "Antigravity Memory (agy-mem)",
+  "version": "2.0.0",
+  "description": "Local-only, zero-daemon persistent cross-session forensic memory for Antigravity with unified ~/.gemini/agy-mem SQLite WAL/FTS5 + SHA-256 blobs/ vault, SessionStart/PreInvocation/PostToolUse/Stop hooks, and the 5-tab Gemini Obsidian Nebula Workbench (Observations, Sessions Dossier Inspector, Work State, Auto Orchestrator, Manual Switchboard).",
+  "logo": "assets/logo.svg",
+  "disabled": true,
+  "suggestedPrompts": [
+    "Search agy-mem across all forensic scopes for recent decisions, code diffs, or assets in this workspace",
+    "Open the agy-mem panel to browse saved observations, session dossiers, or manage skills in the Switchboard",
+    "Save a durable memory note summarizing today's fix, root cause, and verification results",
+    "Run agy-mem doctor and inspect workspace memory stats"
+  ]
+}

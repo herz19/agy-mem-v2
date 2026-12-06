@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agy_mem": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/run_server.py"
+      ]
+    }
+  }
+}
